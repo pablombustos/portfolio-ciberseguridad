@@ -35,7 +35,7 @@ Laboratorio práctico enfocado en la identificación de una configuración inseg
 
 **Herramientas:** Nmap, cliente MySQL/MariaDB y Kali Linux.
 
-📄 **Documentación:** [Bitácora 02 - Sequel (PDF)](Bitacora-02-Sequel.pdf)
+📄 **Documentación:** [Bitácora 02 - Sequel (PDF)](02Sequel.pdf)
 
 ### Proyecto 4 - Laboratorio Crocodile | Hack The Box
 
@@ -50,7 +50,7 @@ Laboratorio práctico de reconocimiento, enumeración y explotación de servicio
 
 **Herramientas:** Nmap, FTP, Gobuster, Kali Linux y navegador web.
 
-📄 **Documentación:** [Bitácora 03 - Crocodile (PDF)](Bitacora-03-Crocodile.pdf)
+📄 **Documentación:** [Bitácora 03 - Crocodile (PDF)](03Crocodile.pdf)
 
 ## Herramientas y tecnologías
 
