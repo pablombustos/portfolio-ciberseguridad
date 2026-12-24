@@ -50,7 +50,7 @@ Laboratorio práctico de reconocimiento, enumeración y explotación de servicio
 
 **Herramientas:** Nmap, FTP, Gobuster, Kali Linux y navegador web.
 
-📄 **Documentación:** [Bitácora 03 - Crocodile (PDF)](03Crocodile.pdf)
+📄 **Documentación:** [Bitácora 03 - Crocodile (PDF)](04-Crocodile/Bitacora3.pdf)
 
 ## Herramientas y tecnologías
 
