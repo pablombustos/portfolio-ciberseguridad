@@ -1,0 +1,9 @@
+# Laboratorio Crocodile - Hack The Box
+
+Laboratorio práctico de ciberseguridad enfocado en el reconocimiento y la enumeración de servicios FTP y HTTP, identificando posibles exposiciones de información y configuraciones inseguras.
+
+Durante la práctica se utilizó Nmap para identificar servicios y puertos abiertos, FTP para analizar archivos accesibles y Gobuster para descubrir directorios y recursos web. Finalmente, se utilizaron credenciales encontradas durante la enumeración para acceder al panel administrativo.
+
+**Herramientas utilizadas:** Nmap, FTP, Gobuster y Kali Linux.
+
+**Objetivo:** Comprender los riesgos asociados a la exposición de información sensible y a los controles de acceso inadecuados en servicios web.
