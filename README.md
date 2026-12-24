@@ -35,7 +35,7 @@ Laboratorio práctico enfocado en la identificación de una configuración inseg
 
 **Herramientas:** Nmap, cliente MySQL/MariaDB y Kali Linux.
 
-📄 **Documentación:** [Bitácora 02 - Sequel (PDF)](02Sequel.pdf)
+📄 **Documentación:** [Bitácora 02 - Sequel (PDF)](Bitacora2.pdf)
 
 ### Proyecto 4 - Laboratorio Crocodile | Hack The Box
 
